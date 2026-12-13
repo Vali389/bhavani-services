@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #082B67;
+  --color-brand-blue: #123F91;
+  --color-brand-red: #E52332;
+  --color-brand-yellow: #FFC928;
+  --color-brand-surface: #F5F7FB;
+  --color-brand-ink: #17243B;
+  --color-brand-muted: #64748B;
+  --color-whatsapp: #25D366;
+
+  --font-heading: 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-brand-ink);
+    background-color: #ffffff;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-brand-navy);
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+.btn-font {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.card-shadow {
+  box-shadow: 0 8px 28px -6px rgba(8, 43, 103, 0.08), 0 2px 8px -2px rgba(8, 43, 103, 0.04);
+}
+
+.card-shadow-hover {
+  box-shadow: 0 18px 38px -10px rgba(8, 43, 103, 0.16), 0 6px 14px -4px rgba(8, 43, 103, 0.08);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-up {
+  animation: fadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-up {
+    animation: none;
+  }
+}
