@@ -1,11 +1,13 @@
 import {
   Award,
   BadgeIndianRupee,
+  Briefcase,
   CalendarCheck,
   CheckCircle2,
   ChevronRight,
   Clock,
   Eye,
+  GraduationCap,
   HeartHandshake,
   ShieldCheck,
   Target,
@@ -15,7 +17,7 @@ import {
 import { Link } from 'react-router-dom'
 import aboutCommitmentImg from '../assets/extracted/about-commitment.png'
 import aboutHeroBg from '../assets/hero-bgs/about-hero-bg.png'
-import aboutStoryImg from '../assets/extracted/about-story.png'
+import bhavaniImage from '../assets/hero-bgs/bhavani-image.png'
 import SEO from '../components/SEO'
 import { SITE_CONFIG } from '../data/siteConfig'
 
@@ -126,12 +128,28 @@ export default function AboutPage({ onBookClick }) {
       <section className="bg-white py-14 sm:py-16 lg:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-3xl border border-slate-200 bg-[#F5F7FB] p-2 shadow-lg">
+            <div className="overflow-hidden rounded-3xl border border-slate-200 bg-[#F5F7FB] p-2.5 shadow-lg">
               <img
-                src={aboutStoryImg}
-                alt="Bhavani Services leadership and coordination"
+                src={bhavaniImage}
+                alt="Bhavani — B.Ed., 6 years of experience, leading Bhavani Services"
                 className="aspect-[4/4] w-full rounded-2xl object-cover object-top"
               />
+              <div className="flex flex-wrap items-center justify-between gap-2 px-3 pt-3.5 pb-1.5">
+                <div>
+                  <h3 className="font-[Poppins] text-lg font-bold text-[#082B67]">Bhavani</h3>
+                  <p className="text-xs font-medium text-[#64748B]">
+                    {SITE_CONFIG.brandName} • {SITE_CONFIG.address}
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-1.5">
+                  <span className="rounded-full bg-[#082B67] px-3 py-1 font-[Poppins] text-xs font-semibold text-white">
+                    B.Ed.
+                  </span>
+                  <span className="rounded-full bg-[#FFC928] px-3 py-1 font-[Poppins] text-xs font-bold text-[#082B67]">
+                    6 Years Experience
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -140,13 +158,17 @@ export default function AboutPage({ onBookClick }) {
               Who We Are
             </span>
             <h2 className="mt-2 text-2xl font-bold text-[#082B67] sm:text-3xl">
-              One Dedicated Team for Every Maintenance &amp; Interior Need
+              Led by Bhavani — Dedicated to Dependable Home &amp; Office Care
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#64748B]">
-              Bhavani Services brings together skilled technicians across essential maintenance
-              trades, electronics &amp; appliance servicing, deep cleaning, and full interior
-              renovation. Instead of coordinating separate contractors for every small or large
-              requirement, homeowners and businesses can rely on one accountable service partner.
+              Led by <strong className="font-semibold text-[#082B67]">Bhavani</strong> (
+              <strong className="font-semibold text-[#082B67]">B.Ed.</strong>, with{' '}
+              <strong className="font-semibold text-[#082B67]">6 years of experience</strong>),{' '}
+              {SITE_CONFIG.brandName} brings together skilled technicians across essential
+              maintenance trades, electronics &amp; appliance servicing, deep cleaning, and full
+              interior renovation. Instead of coordinating separate contractors for every small or
+              large requirement, homeowners and businesses can rely on one accountable service
+              partner.
             </p>
             <p className="mt-3 text-base leading-relaxed text-[#64748B]">
               We serve apartment residents, independent homeowners, corporate offices, retail
@@ -154,6 +176,27 @@ export default function AboutPage({ onBookClick }) {
               everything from routine switch and tap repairs to turnkey modular kitchens,
               waterproofing, painting, and flooring.
             </p>
+
+            <div className="mt-6 grid gap-3.5 sm:grid-cols-2">
+              <div className="flex items-center gap-3.5 rounded-2xl border border-slate-200/80 bg-[#F5F7FB] p-4">
+                <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#082B67] text-white">
+                  <GraduationCap className="h-5 w-5" strokeWidth={2} aria-hidden="true" />
+                </span>
+                <div>
+                  <p className="text-xs font-semibold text-[#64748B] uppercase">Qualification</p>
+                  <p className="font-[Poppins] text-base font-bold text-[#082B67]">B.Ed.</p>
+                </div>
+              </div>
+              <div className="flex items-center gap-3.5 rounded-2xl border border-[#FFC928]/60 bg-[#FFC928]/15 p-4">
+                <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#FFC928] text-[#082B67]">
+                  <Briefcase className="h-5 w-5" strokeWidth={2} aria-hidden="true" />
+                </span>
+                <div>
+                  <p className="text-xs font-semibold text-[#64748B] uppercase">Experience</p>
+                  <p className="font-[Poppins] text-base font-bold text-[#082B67]">6 Years</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
