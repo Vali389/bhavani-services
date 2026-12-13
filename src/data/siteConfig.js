@@ -6,7 +6,7 @@ export const SITE_CONFIG = {
   phoneRaw: '+919121555767',
   whatsappDisplay: '9390686099',
   whatsappRaw: '919390686099',
-  email: 'bhavaniservices.vja@gmail.com',
+  email: 'bhavaniservices3@gmail.com',
   hoursDisplay: 'Mon – Sat: 9:00 AM – 7:00 PM',
   sundayStatus: 'Sunday: Closed',
   address: 'BHEL, Hyderabad',
